@@ -11,4 +11,4 @@ The details of every slash command will be written here.
 ### ShipMe
 - **Command**: /shipme
 - **Description**: owo
-- **Example Output**: I ship snowflake023, with lovable_dolphin!
+- **Example Output**: I ship snowflake023 with lovable_dolphin!
