@@ -18,5 +18,5 @@ The details of every slash command will be written here.
 - **Description**: Lists details of the past 5 events in the server.
 - **Example Output**: 
 
-![image](https://github.com/user-attachments/assets/dd4075af-2ace-46ed-84cc-dbda38d39695)
+![image](https://github.com/user-attachments/assets/ae5d9367-d472-4299-990a-da165cca3a09)
 
