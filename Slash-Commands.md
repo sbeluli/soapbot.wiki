@@ -33,10 +33,10 @@ The details of every slash command will be written here.
 - **Command**: /remindme
 - **Description**: Set up a one time ping as a reminder.
 - **Parameters**: 
-   - *message*: The message to send
-   - *time_units*: The units of time you want to input. Default: hours
-   - *time*: How far in the future you want to be reminded, in time_units. Default: 1
-   - *channel*: The channel to remind you in. Default: Current Channel
+   - *message:* The message to send
+   - *time_units:* The units of the time you want to input. Default: hours
+   - *time:* How far in the future you want to be reminded, in time_units. Default: 1
+   - *channel:* The channel to remind you in. Default: Current Channel
 - **Example Output**:
 
 `**Reminder** for @snowy132:`
