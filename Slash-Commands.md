@@ -40,7 +40,7 @@ The details of every slash command will be written here.
    - *ephemeral:* Whether the confirmation message can only be seen by you (true) or everyone (false). Default: true
 - **Example Output**:
 
-`**Reminder** for @snowy132:`
+`Reminder for @snowy132:`
 
 `this is my reminder!`
 
