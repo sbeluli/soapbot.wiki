@@ -37,6 +37,7 @@ The details of every slash command will be written here.
    - *time_units:* The units of the time you want to input. Default: hours
    - *time:* How far in the future you want to be reminded, in time_units. Default: 1
    - *channel:* The channel to remind you in. Default: Current Channel
+   - *ephemeral:* Whether the confirmation message can only be seen by you (true) or everyone (false). Default: true
 - **Example Output**:
 
 `**Reminder** for @snowy132:`
