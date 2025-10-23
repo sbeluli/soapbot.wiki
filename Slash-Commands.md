@@ -20,9 +20,23 @@ The details of every slash command will be written here.
 
 ***
 
+### PastEvents
+- **Command**: /pastevents
+- **Description**: Lists details of the past 5 events in the server, starting from the most recently finished event.
+- **Example Output**: 
+
+![image](https://github.com/user-attachments/assets/48480da8-d0d8-4980-a8f5-79867f067a98)
+
+***
+
 ### RemindMe
 - **Command**: /remindme
 - **Description**: Set up a one time ping as a reminder.
+- **Parameters**: 
+   - *message*: The message to send
+   - *time_units*: The units of time you want to input. Default: hours
+   - *time*: How far in the future you want to be reminded, in time_units. Default: 1
+   - *channel*: The channel to remind you in. Default: Current Channel
 - **Example Output**:
 
 `**Reminder** for @snowy132:`
@@ -30,11 +44,4 @@ The details of every slash command will be written here.
 `this is my reminder!`
 
 ***
-
-### PastEvents
-- **Command**: /pastevents
-- **Description**: Lists details of the past 5 events in the server, starting from the most recently finished event.
-- **Example Output**: 
-
-![image](https://github.com/user-attachments/assets/48480da8-d0d8-4980-a8f5-79867f067a98)
 
