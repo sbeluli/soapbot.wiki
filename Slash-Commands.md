@@ -24,7 +24,7 @@ The details of every slash command will be written here.
 
 ### PastEvents
 - **Command**: /pastevents
-- **Description**: Lists details of the past 5 events in the server, starting from the most recently finished event.
+- **Description**: Lists details of the past events in the server, starting from the most recently finished event.
 - **Parameters**: None
 - **Example Output**: 
 
