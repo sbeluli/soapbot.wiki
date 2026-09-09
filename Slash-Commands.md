@@ -54,6 +54,7 @@ The details of every slash command will be written here.
 - **Description**: Make a reminder for a certain date.
 - **Parameters**: 
    - *message:* The message to send
+   - *timezone:* The timezone identifier. Default: America/Toronto
    - *year:* The year number. Default: current
    - *month:* The month. Default: current
    - *day:* The numbered day of the month. Default: current
